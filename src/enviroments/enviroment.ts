@@ -1,8 +1,8 @@
 
 
 export const ConfigSpotify = {
-  clientId: '150f6037b02241b8bde9faf617a272df',
-  clientSecret: '2aeaf70cd83d4b16a9c3bb7985e31715',
+  clientId: '',
+  clientSecret: '',
   authEndpoint: 'https://accounts.spotify.com/authorize',
   redirectUrl: 'https://localhost:4200/login/',
   apitUrl: 'https://api.spotify.com/v1',
