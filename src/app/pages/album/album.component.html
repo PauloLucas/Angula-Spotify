@@ -1,0 +1,27 @@
+<div class="album-details">
+  <!-- Cabeçalho do álbum -->
+  <div class="album-header">
+    <img [src]="albumCover" [alt]="albumTitle" class="album-cover" />
+    <div class="album-info">
+      <h2>{{ albumTitle }}</h2>
+      <p>{{ artistName }}</p>
+    </div>
+  </div>
+
+  <!-- Lista de faixas -->
+  <div class="tracks">
+    <div class="track-header">
+      <span>Track</span>
+      <span>Year</span>
+    </div>
+
+    <div class="track" *ngFor="let track of tracks">
+      <div class="track-left">
+        <span class="track-number">●</span>
+        <span class="track-title">{{ track.title }}</span>
+        <span class="track-duration">{{ track.duration }}</span>
+      </div>
+      <span class="track-year">{{ track.year }}</span>
+    </div>
+  </div>
+</div>

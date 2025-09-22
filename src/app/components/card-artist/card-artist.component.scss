@@ -1,0 +1,66 @@
+@import 'css-variaveis.scss';
+
+.card-artist {
+  background-color: #181818;
+  border-radius: 8px;
+  padding: 16px;
+  width: 180px;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+  position: relative;
+
+  &:hover {
+    background-color: #282828;  
+    border-color: #1db954;
+    border-style: solid;
+  }
+
+  .image-wrapper {
+    position: relative;
+    border-radius: 50%;
+    overflow: hidden;
+    margin-bottom: 12px;
+
+    img {
+      width: 100%;
+      height: auto;
+      border-radius: 50%;
+    }
+
+    .play-btn {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      background-color: #1db954;
+      border: none;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+
+      fa-icon {
+        color: #000;
+        font-size: 16px;
+      }
+    }
+  }
+
+  h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: bold;
+    color: $fontColor;
+  }
+
+  p {
+    margin: 4px 0 0 0;
+    font-size: 14px;
+    color: #b3b3b3;
+  }
+}

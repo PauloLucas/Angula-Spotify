@@ -1,1 +1,26 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'css-variaveis.scss';
+
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: $backgroundColor;
+  color: $fontColor;
+
+  overflow: hidden;
+}
+* {
+  font-family: Roboto, "HelveticaNeue", sans-serif;
+  box-sizing: border-box;
+}
+
+.flex {
+  display: flex;
+  
+  &-center {
+    align-items: center;
+    justify-content: center;
+  }
+}
+

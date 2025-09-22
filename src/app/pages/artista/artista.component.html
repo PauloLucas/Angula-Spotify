@@ -1,0 +1,15 @@
+<div class="artist-page">
+  <!-- Card do artista -->
+  <div class="artist-header">
+    <img [src]="artistImage" [alt]="artistName" class="artist-image" />
+    <div class="artist-info">
+      <h2>{{ artistName }}</h2>
+      <p>Artist</p>
+    </div>
+    <button class="follow-btn" (click)="followArtist()">Follow</button>
+  </div>
+
+  <!-- Lista de álbuns -->
+  <h3>Albums</h3>
+  <app-list-card-albums [artistId]="artistId"></app-list-card-albums>
+</div>

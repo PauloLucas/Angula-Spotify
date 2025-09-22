@@ -1,0 +1,23 @@
+@import 'css-variaveis.scss';
+
+.list-cards {
+  flex: none;            
+  max-height: 320px;
+  padding: 20px;
+  background-color: $backgroundColor;
+  color: $fontColor;
+  overflow: hidden;
+
+  h2 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 12px;
+  }
+
+  .cards-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    height: calc(100% - 32px);
+  }
+}

@@ -1,0 +1,89 @@
+@import 'css-variaveis.scss';
+
+.album-details {
+  padding: 20px;
+  background-color: #121212;
+  color: $fontColor;
+  min-height: 100%;
+}
+
+.album-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background-color: #181818;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+
+  .album-cover {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+
+  .album-info {
+    flex: 1;
+
+    h2 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    p {
+      margin: 4px 0 0;
+      font-size: 14px;
+      color: #b3b3b3;
+    }
+  }
+}
+
+.tracks {
+  .track-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 12px;
+    color: #b3b3b3;
+  }
+
+  .track {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid #282828;
+
+    &:hover {
+      background-color: #181818;
+    }
+
+    .track-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      .track-number {
+        font-size: 12px;
+        color: $backgroundColor;
+      }
+
+      .track-title {
+        font-size: 14px;
+      }
+
+      .track-duration {
+        font-size: 12px;
+        color: #b3b3b3;
+      }
+    }
+
+    .track-year {
+      font-size: 12px;
+      color: #b3b3b3;
+    }
+  }
+}

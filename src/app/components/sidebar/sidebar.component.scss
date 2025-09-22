@@ -1,0 +1,42 @@
+@import 'css-variaveis.scss';
+
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background-color: $backgroundColor;
+  padding: 20px 0;
+  color: $fontColor;
+  font-family: Arial, sans-serif;
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      display: flex;
+      align-items: center;
+      padding: 12px 20px;
+      cursor: pointer;
+      transition: background 0.3s;
+
+      fa-icon {
+        margin-right: 12px;
+        font-size: 18px;
+      }
+
+      span {
+        font-size: 14px;
+      }
+
+      &:hover {
+        background-color: $primariColor;
+        color: $fontColor;
+      }
+
+      &.active {
+        background-color: #282828;
+      }
+    }
+  }
+}

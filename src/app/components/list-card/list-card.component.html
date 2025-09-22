@@ -1,0 +1,10 @@
+<div class="list-cards">
+  <h2>{{ cardName }}</h2>
+  <div class="cards-grid">
+    <app-card-artist *ngFor="let artist of artists" 
+      [name]="artist.name"
+      [type]="artist.type"
+      [imageUrl]="artist.imageUrl"
+    ></app-card-artist>
+  </div>
+</div>

@@ -1,0 +1,22 @@
+.layout {
+  display: flex;
+  height: 100vh;
+  height: calc(100vh - 60px); 
+}
+
+app-sidebar {
+  width: 220px; 
+  flex-shrink: 0;
+}
+
+app-list-card {
+  flex: 1; 
+  overflow-y: auto; 
+}
+
+.content {
+  flex: 1;
+  background-color: #121212;
+  padding: 20px;
+  overflow-y: auto;
+}

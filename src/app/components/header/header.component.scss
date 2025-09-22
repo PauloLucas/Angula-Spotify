@@ -1,0 +1,64 @@
+@import 'css-variaveis.scss';
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  background: $backgroundColor;
+  border-bottom: 1px solid #e6e6e6;
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+
+    .spotify-icon {
+      font-size: 28px;
+      color: $primariColor;
+    }
+
+    .header__title {
+      font-size: 18px;
+      font-weight: bold;
+      color: $fontColor;
+
+    }
+  }
+
+  &__search {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+
+    input {
+      width: 60%;
+      max-width: 400px;
+      padding: 6px 12px;
+      border-radius: 20px;
+      border: 1px solid #ccc;
+      outline: none;
+
+      &:focus {
+        border-color: $primariColor;
+      }
+    }
+  }
+
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    .icon {
+      font-size: 20px;
+      cursor: pointer;
+      color: $fontColor;
+
+      &:hover {
+        color: $primariColor;
+      }
+    }
+  }
+}

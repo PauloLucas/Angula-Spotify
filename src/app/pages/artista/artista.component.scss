@@ -1,0 +1,89 @@
+@import 'css-variaveis.scss';
+
+.artist-page {
+  padding: 20px;
+  color: $fontColor;
+  background-color: $backgroundColor;
+  min-height: 100%;
+}
+
+.artist-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background-color: #181818;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+
+  .artist-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .artist-info {
+    flex: 1;
+
+    h2 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    p {
+      margin: 4px 0 0;
+      font-size: 14px;
+      color: #b3b3b3;
+    }
+  }
+
+  .follow-btn {
+    background: transparent;
+    border: 1px solid $fontColor;
+    color: $fontColor;
+    padding: 6px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.3s;
+
+    &:hover {
+      background: $primariColor;
+      color: #000;
+    }
+  }
+}
+
+.albums-grid {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+
+  .album-card {
+    background-color: #181818;
+    padding: 10px;
+    border-radius: 6px;
+    width: 120px;
+    text-align: center;
+
+    img {
+      width: 100%;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+
+    .album-title {
+      font-size: 14px;
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .album-year {
+      font-size: 12px;
+      color: #b3b3b3;
+    }
+  }
+}

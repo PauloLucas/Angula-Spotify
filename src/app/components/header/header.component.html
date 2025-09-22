@@ -1,0 +1,19 @@
+<header class="header">
+  <!-- Logo -->
+  <div class="header__logo" (click)="goToLogin()">
+    <fa-icon class="spotify-icon" [icon]="['fab', 'spotify']"></fa-icon>
+
+    <span class="header__title">Spotify</span>
+  </div>
+
+  <!-- Campo de busca -->
+  <div class="header__search">
+    <input type="text" placeholder="Search artists, songs, and podcasts" />
+  </div>
+
+  <!-- Ícones -->
+  <div class="actions">
+    <fa-icon [icon]="['fas', 'bell']" class="icon"></fa-icon>
+    <fa-icon [icon]="['fas', 'microphone']" class="icon"></fa-icon>
+  </div>
+</header>
